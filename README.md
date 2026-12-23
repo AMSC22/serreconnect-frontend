@@ -88,6 +88,6 @@ Refer to the source code for the exact environment variables and API configurati
 - Portfolio: [cedric-dev.netlify.app](https://cedric-dev.netlify.app/)
 ## Screenshots
 
-![serreconnect-frontend](screenshots/dashboard.png)
+![serreconnect-frontend](screenshots/dashboard.jpeg)
 
-![serreconnect-frontend](screenshots/greenhouse-controls.png)
+![serreconnect-frontend](screenshots/greenhouse-controls.jpeg)
