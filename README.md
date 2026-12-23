@@ -91,3 +91,4 @@ Refer to the source code for the exact environment variables and API configurati
 ![serreconnect-frontend](screenshots/login.jpeg)
 
 ![serreconnect-frontend](screenshots/dashboard.jpeg)
+
