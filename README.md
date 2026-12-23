@@ -86,3 +86,8 @@ Refer to the source code for the exact environment variables and API configurati
 
 - GitHub: [@amsc22](https://github.com/amsc22)
 - Portfolio: [cedric-dev.netlify.app](https://cedric-dev.netlify.app/)
+## Screenshots
+
+![Greenhouse dashboard](screenshots/dashboard.png)
+
+![Greenhouse controls](screenshots/greenhouse-controls.png)
